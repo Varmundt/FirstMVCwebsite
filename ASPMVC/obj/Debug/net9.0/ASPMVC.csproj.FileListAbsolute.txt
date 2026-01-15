@@ -16,7 +16,6 @@ C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\ASPMVC.RazorAssembly
 C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\ASPMVC.RazorAssemblyInfo.cs
 C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\scopedcss\bundle\ASPMVC.styles.css
 C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\compressed\llwpz7jzc5-61n19gt1b8.gz
-C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\compressed\mbl2z57tem-xtxxf3hu2r.gz
 C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\compressed\vnstetx9y3-t1cqhe9u97.gz
 C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\compressed\ov0t5cknbo-c2jlpeoesf.gz
 C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\compressed\somdu72eh8-sejl45xvog.gz
@@ -91,3 +90,4 @@ C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\ASPMVC.pdb
 C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\ASPMVC.genruntimeconfig.cache
 C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\ref\ASPMVC.dll
 C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\compressed\i9fh62ikfe-fk7qw8tkvv.gz
+C:\Users\mauri\RiderProjects\ASPMVC\ASPMVC\obj\Debug\net9.0\ASPMVC.sourcelink.json

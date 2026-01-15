@@ -7,11 +7,11 @@
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="~/css/style.css">
-    <title>Document</title>
+    <title>Enquete</title>
 </head>
 <body>
 <h2>Resultado Parcial</h2>
-<h4>Você teria coragem de fazer uma viagem sem volta para marte?</h4>
+<h4>"Você teria coragem de fazer uma viagem sem volta para marte?"</h4>
 @foreach (Resposta r in Model)
 {
     <p>@(r.Nome): @(r.Sim != null && r.Sim.Value ? "Sim" : "Não")</p>
